@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>请选择您要访问的内容</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; }
+        .button {
+            display: block; width: 80%; margin: 10px auto; padding: 15px;
+            background-color: #007bff; color: white; text-decoration: none;
+            border-radius: 5px; font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <h2>请选择</h2>
+    <a href="https://选项一的网址.com" class="button">选项一</a>
+    <a href="https://选项二的网址.com" class="button">选项二</a>
+    <a href="https://选项三的网址.com" class="button">选项三</a>
+    <!-- 继续添加更多选项... -->
+</body>
+</html>
